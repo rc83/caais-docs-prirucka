@@ -33,7 +33,11 @@ Nezadává se jen sériové číslo certifikátu. Nahraje se veřejná část ce
 
 *7. Co dělat při problémech s přihlášením nebo certifikátem?*
 
-Nejprve doporučujeme vyzkoušet anonymní okno prohlížeče nebo smazání cookies. Jako záložní varianta se doporučuje přihlášení přes Identitu občana. Pokud problém přetrvá, kontaktujte podporu.
+V případě problémů s přihlášením doporučujeme nejprve vyzkoušet přihlášení v anonymním okně prohlížeče, případně vymazat cookies a mezipaměť prohlížeče. Jako alternativní způsob přihlášení lze využít Identitu občana.
+
+Upozorňujeme, že hardwarové autentizační tokeny nelze pro přihlášení do CAAIS využít, protože nepodporují požadované kryptografické algoritmy.
+
+Pokud problémy přetrvávají, obraťte se na uživatelskou podporu CAAIS.
 
 Účty, profily a role
 --------------------
