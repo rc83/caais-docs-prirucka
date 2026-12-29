@@ -14,6 +14,7 @@ Uživatelská příručka CAAIS
    uzivatel/index
    ucet/sprava_uctu
    certifikaty/index
+   subjekt
    CAAIS/index
    faq
 
